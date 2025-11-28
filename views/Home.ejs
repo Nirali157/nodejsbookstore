@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="/insert" method="post">
+        Book Name <input type="text" name="bookname">
+        Author <input type="text" name="author">
+        Price <input type="text" name="price">
+        Description <textarea name="description"></textarea>
+        <input type="submit">
+    </form>
+
+    <table border="1">
+        <tr>
+            <td> Book Name</td>
+            <td> Author</td>
+            <td> Price</td>
+            <td> Description</td>
+            <td colspan="2"> Action</td>
+        </tr>
+
+        <% user1.map((el,id)=>{%>
+                <tr>
+                    <td><%= el.bookname  %></td>
+                    <td><%= el.author  %></td>
+                    <td><%= el.price  %></td>
+                    <td><%= el.description  %></td>
+                    <td><a href="/edit?id=<%=el._id  %>">Edit</a></td>
+                   <td> <a href="/delete?id=<%=el._id  %>">Delete</a></td>
+                </tr>
+            <% }) %>
+
+    </table>
+</body>
+
+</html>

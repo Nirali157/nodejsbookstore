@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/editData" method="post">
+          <input type="hidden" name="id" value="<%= user1._id %>">
+        Book Name <input type="text" name="bookname" value="<%=user1.bookname %>">
+        Author <input type="text" name="author" value="<%=user1.author %>">
+        Price <input type="text" name="price" value="<%=user1.price %>">
+        Description <textarea name="description" value="<%=user1.description %>"></textarea>
+        <input type="submit">
+    </form>
+
+</body>
+</html>
